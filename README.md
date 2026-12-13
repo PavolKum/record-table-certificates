@@ -108,4 +108,4 @@ To check a file yourself: upload it from `robinx/solutions/` to the table's publ
 
 Code and proofs were produced and checked by AI systems. Directed by Pavol Kumorovitz.
 
-Licence: not yet chosen
+Licence: the programs (verifiers and checkers) are under the MIT licence, see `LICENSE`; the data files (tours, bounds, certificates, solution files, tables) are under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
