@@ -1,0 +1,31 @@
+SHA-256 of every file in this zip (path-only edits listed at the end)
+
+5e3b0913142b20202fc92d8b917651232914f0bd2982535cb60233970b0ea540  certificates/jovianmoons_20_161.cert.npz
+9ad0ef55e911c7c511af1e169ea100a43c10fda339eb4fe039c5d8d07e0f81c6  certificates/asteroids_20_161.cert.npz
+cc4064cab88c6ba22e11dc73a1eca4f87feb49c029d4eafdfc089e8624240ed6  certificates/asteroids_40_161.cert.npz
+6133c1ae8c9c9964f4e0ce5a15944fd40530ebfb6b97c6ab88f9e5de6a30af23  certificates/asteroids_40_81.cert.npz
+2cc2f22c2fb600f72417d3f4216f2835f6254f6cb960326f1c3c0b07e1961d0c  certificates/asteroids_80_81.cert.npz
+a0c4777e697861bb31bcecd09c1c0d6a76ea34d2677de6210a40a875deee395a  tours/jovianmoons_20_161.sol
+cd2173378027fcc9677bb20cdd1e9ac18c21969f514e06a8e82d28bd13e95a48  tours/asteroids_20_161.sol
+b1d0fc09db97438983dad23239e2b156abbc191ac7d02b275459898c3ee485a3  tours/asteroids_40_81.sol
+062907cee1ec866390beb951a15505fce7fbd7265922a1a0cf94fb29ba7e920b  tours/asteroids_40_161.sol
+4223b2eef0be6081de9f716f31793c55f679db757e1e092bf28187c678677711  tours/asteroids_80_81.sol
+3efa19f5b527ef5e3789caab3eb323fd5845735fb3650bc32348f3061e4d37d1  tours/asteroids_80_161.sol
+b466234bdaf780de06a784f14a280b3ced34a6840f794691c396611f128917e4  lower_bounds/asteroids_80_161.lb
+c829277076ca62258bdf13f569571d0e519e85aca2ca2bc914ca63f605f94af3  lower_bounds/asteroids_80_81.lb
+92725be8ef426b523480ec9f59c0dbe15bb3b5c31e648057c9adedc71458f913  check/check.py
+426f8a06f2fba861d46d3aa887899b4a62987c3cad686049d45428d1f7eca9e7  check/check_lb.py
+98d239be0380112e0261425ceafb1d12a7a370bf44264d8d4abab6113c24d9e4  check/pins.json
+fba68ccb0fb3cd422d8ace3cc2ed406f30fd5d2054fbd57c3425607d07ff8470  verifier_1/verify.py
+83b77539594ec30443514ec596833c6385a0e621b273a43d2e1ed3eb66c3fe9a  verifier_1/kcore.py
+c1d09733272900bc26daa2b057a48f80fc0604bfd6e7647b67278abdc9915992  verifier_2/verify_cert.py
+324fb3d56e2d40002ace0185dbbf0b6239ab71950f28fc638d751fbf0914fe03  verifier_3/verify1.py
+033c594c0fde475b3d4e4dcb4c79ec31872cbdce0cbef95a426e365445cef0fa  verifier_3/k1core.py
+7fb3675e4f06f81df723576e343e3c0bca7863d8d31f42f7253f74d3ff612b62  README.txt
+
+verifier_1/kcore.py line 13: machine path replaced by: ROOT = os.environ.get("KTSP_ROOT", os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+verifier_1/kcore.py line 16: machine path replaced by: CACHE = os.environ.get("KCHECK_CACHE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache"))
+verifier_2/verify_cert.py line 22: machine path replaced by: os.environ["NUMBA_CACHE_DIR"] = os.path.join(os.path.dirname(os.path.abspath(__file__)), "numba_cache")
+verifier_2/verify_cert.py line 30: machine path replaced by: KTSP_ROOT = os.environ.get("KTSP_ROOT", os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+verifier_2/verify_cert.py line 33: machine path replaced by: CERT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "certificates")
+verifier_3/k1core.py line 16: machine path replaced by: ROOT = os.environ.get("KTSP_ROOT", os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))

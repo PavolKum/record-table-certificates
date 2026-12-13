@@ -1,0 +1,41 @@
+instance,teams,listed_best,new_value,change_pct,feasible,violations,status,solution_file
+CIRC22_Mirrored,22,2880,2400,-16.7,yes,0,official validator,solutions/CIRC22_Mirrored_2400.xml
+GAL22_Mirrored,22,40580,35330,-12.9,yes,0,official validator,solutions/GAL22_Mirrored_35330.xml
+INCR22_Mirrored,22,39440,34438,-12.7,yes,0,official validator,solutions/INCR22_Mirrored_34438.xml
+LINE22_Mirrored,22,3654,3016,-17.5,yes,0,official validator,solutions/LINE22_Mirrored_3016.xml
+CIRC24_Mirrored,24,3782,3030,-19.9,yes,0,official validator,solutions/CIRC24_Mirrored_3030.xml
+GAL24_Mirrored,24,53125,44839,-15.6,yes,0,official validator,solutions/GAL24_Mirrored_44839.xml
+INCR24_Mirrored,24,57548,45476,-21.0,yes,0,official validator,solutions/INCR24_Mirrored_45476.xml
+LINE24_Mirrored,24,4720,3808,-19.3,yes,0,official validator,solutions/LINE24_Mirrored_3808.xml
+CIRC26_Mirrored,26,4848,3888,-19.8,yes,0,official validator,solutions/CIRC26_Mirrored_3888.xml
+GAL26_Mirrored,26,69429,58372,-15.9,yes,0,official validator,solutions/GAL26_Mirrored_58372.xml
+INCR26_Mirrored,26,79236,64800,-18.2,yes,0,official validator,solutions/INCR26_Mirrored_64800.xml
+LINE26_Mirrored,26,6228,4998,-19.7,yes,0,official validator,solutions/LINE26_Mirrored_4998.xml
+CIRC28_Mirrored,28,6206,4674,-24.7,yes,0,official validator,solutions/CIRC28_Mirrored_4674.xml
+GAL28_Mirrored,28,91776,76487,-16.7,yes,0,official validator,solutions/GAL28_Mirrored_76487.xml
+INCR28_Mirrored,28,107590,83700,-22.2,yes,0,official validator,solutions/INCR28_Mirrored_83700.xml
+LINE28_Mirrored,28,7760,5956,-23.2,yes,0,official validator,solutions/LINE28_Mirrored_5956.xml
+CIRC30_Mirrored,30,7260,5666,-22.0,yes,0,official validator,solutions/CIRC30_Mirrored_5666.xml
+GAL30_Mirrored,30,119574,94837,-20.7,yes,0,official validator,solutions/GAL30_Mirrored_94837.xml
+INCR30_Mirrored,30,150614,109352,-27.4,yes,0,official validator,solutions/INCR30_Mirrored_109352.xml
+LINE30_Mirrored,30,9978,7252,-27.3,yes,0,official validator,solutions/LINE30_Mirrored_7252.xml
+CIRC32_Mirrored,32,9182,6936,-24.5,yes,0,official validator,solutions/CIRC32_Mirrored_6936.xml
+GAL32_Mirrored,32,144757,117171,-19.1,yes,0,official validator,solutions/GAL32_Mirrored_117171.xml
+INCR32_Mirrored,32,188146,143916,-23.5,yes,0,official validator,solutions/INCR32_Mirrored_143916.xml
+LINE32_Mirrored,32,11704,8928,-23.7,yes,0,official validator,solutions/LINE32_Mirrored_8928.xml
+CIRC34_Mirrored,34,11118,8098,-27.2,yes,0,official validator,solutions/CIRC34_Mirrored_8098.xml
+GAL34_Mirrored,34,177970,144748,-18.7,yes,0,official validator,solutions/GAL34_Mirrored_144748.xml
+INCR34_Mirrored,34,237446,181626,-23.5,yes,0,official validator,solutions/INCR34_Mirrored_181626.xml
+LINE34_Mirrored,34,14166,10398,-26.6,yes,0,official validator,solutions/LINE34_Mirrored_10398.xml
+CIRC36_Mirrored,36,13182,9436,-28.4,yes,0,official validator,solutions/CIRC36_Mirrored_9436.xml
+GAL36_Mirrored,36,215448,168574,-21.8,yes,0,official validator,solutions/GAL36_Mirrored_168574.xml
+INCR36_Mirrored,36,298032,219984,-26.2,yes,0,official validator,solutions/INCR36_Mirrored_219984.xml
+LINE36_Mirrored,36,16526,12086,-26.9,yes,0,official validator,solutions/LINE36_Mirrored_12086.xml
+CIRC38_Mirrored,38,14824,11254,-24.1,yes,0,official validator,solutions/CIRC38_Mirrored_11254.xml
+GAL38_Mirrored,38,277166,205448,-25.9,yes,0,official validator,solutions/GAL38_Mirrored_205448.xml
+INCR38_Mirrored,38,362180,276190,-23.7,yes,0,official validator,solutions/INCR38_Mirrored_276190.xml
+LINE38_Mirrored,38,18972,14428,-24.0,yes,0,official validator,solutions/LINE38_Mirrored_14428.xml
+CIRC40_Mirrored,40,18218,12754,-30.0,yes,0,local check only,solutions/CIRC40_Mirrored_12754.xml
+GAL40_Mirrored,40,314847,245424,-22.0,yes,0,local check only,solutions/GAL40_Mirrored_245424.xml
+INCR40_Mirrored,40,461660,337126,-27.0,yes,0,local check only,solutions/INCR40_Mirrored_337126.xml
+LINE40_Mirrored,40,23528,16408,-30.3,yes,0,local check only,solutions/LINE40_Mirrored_16408.xml
