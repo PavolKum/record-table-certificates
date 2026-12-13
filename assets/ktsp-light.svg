@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 348" width="820" height="348" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<text x="0.0" y="30.0" font-size="12" fill="#59636e" text-anchor="start" font-weight="600" letter-spacing="1.2">KEPLERIAN TSP</text>
+<text x="0.0" y="96.0" font-size="58" fill="#1f2328" text-anchor="start" font-weight="700">4 of 6</text>
+<text x="0.0" y="128.0" font-size="16" fill="#59636e" text-anchor="start" font-weight="400">open instances</text>
+<text x="0.0" y="150.0" font-size="16" fill="#59636e" text-anchor="start" font-weight="400">proven optimal</text>
+<line x1="392.0" y1="56" x2="392.0" y2="284" stroke="#d1d9e0" stroke-width="1"/>
+<text x="392.0" y="48.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">50%</text>
+<line x1="451.6" y1="56" x2="451.6" y2="284" stroke="#d1d9e0" stroke-width="1"/>
+<text x="451.6" y="48.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">60%</text>
+<line x1="511.2" y1="56" x2="511.2" y2="284" stroke="#d1d9e0" stroke-width="1"/>
+<text x="511.2" y="48.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">70%</text>
+<line x1="570.8" y1="56" x2="570.8" y2="284" stroke="#d1d9e0" stroke-width="1"/>
+<text x="570.8" y="48.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">80%</text>
+<line x1="630.4" y1="56" x2="630.4" y2="284" stroke="#d1d9e0" stroke-width="1"/>
+<text x="630.4" y="48.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">90%</text>
+<line x1="690.0" y1="56" x2="690.0" y2="284" stroke="#d1d9e0" stroke-width="1"/>
+<text x="690.0" y="48.0" font-size="12" fill="#59636e" text-anchor="middle" font-weight="400">100%</text>
+<text x="690.0" y="30.0" font-size="12" fill="#59636e" text-anchor="end" font-weight="400">cost, as a share of the best published route</text>
+<text x="378.0" y="82.0" font-size="13" fill="#1f2328" text-anchor="end" font-weight="400">jovianmoons_20_161</text>
+<rect x="614.7" y="70.0" width="75.3" height="6" rx="3" fill="#8c959f"/>
+<circle cx="690.0" cy="83.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="706.0" y="82.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">proven optimal</text>
+<text x="378.0" y="120.0" font-size="13" fill="#1f2328" text-anchor="end" font-weight="400">asteroids_20_161</text>
+<rect x="553.4" y="108.0" width="136.6" height="6" rx="3" fill="#8c959f"/>
+<circle cx="690.0" cy="121.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="706.0" y="120.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">proven optimal</text>
+<text x="378.0" y="158.0" font-size="13" fill="#1f2328" text-anchor="end" font-weight="400">asteroids_40_81</text>
+<rect x="592.4" y="146.0" width="97.6" height="6" rx="3" fill="#8c959f"/>
+<circle cx="689.3" cy="159.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="706.0" y="158.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">proven optimal</text>
+<text x="378.0" y="196.0" font-size="13" fill="#1f2328" text-anchor="end" font-weight="400">asteroids_40_161</text>
+<rect x="522.8" y="184.0" width="167.2" height="6" rx="3" fill="#8c959f"/>
+<circle cx="678.7" cy="197.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="706.0" y="196.0" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600">proven optimal</text>
+<text x="378.0" y="234.0" font-size="13" fill="#1f2328" text-anchor="end" font-weight="400">asteroids_80_81</text>
+<rect x="567.1" y="222.0" width="122.9" height="6" rx="3" fill="#8c959f"/>
+<rect x="637.5" y="232.0" width="31.2" height="6" rx="3" fill="#257de0"/>
+<text x="706.0" y="234.0" font-size="13" fill="#59636e" text-anchor="start" font-weight="400">gap 21% to 5%</text>
+<text x="378.0" y="272.0" font-size="13" fill="#1f2328" text-anchor="end" font-weight="400">asteroids_80_161</text>
+<rect x="413.8" y="260.0" width="276.2" height="6" rx="3" fill="#8c959f"/>
+<rect x="515.6" y="270.0" width="105.2" height="6" rx="3" fill="#257de0"/>
+<text x="706.0" y="272.0" font-size="13" fill="#59636e" text-anchor="start" font-weight="400">gap 46% to 20%</text>
+<rect x="252.0" y="306.0" width="26" height="6" rx="3" fill="#8c959f"/>
+<text x="286.0" y="312.0" font-size="12" fill="#59636e" text-anchor="start" font-weight="400">before: the answer lay somewhere in this range</text>
+<rect x="252.0" y="326.0" width="26" height="6" rx="3" fill="#257de0"/>
+<text x="286.0" y="332.0" font-size="12" fill="#59636e" text-anchor="start" font-weight="400">now</text>
+<circle cx="334.0" cy="329.0" r="5" fill="#257de0"/>
+<text x="346.0" y="332.0" font-size="12" fill="#59636e" text-anchor="start" font-weight="400">range closed to a point: proven</text>
+</svg>
