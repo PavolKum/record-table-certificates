@@ -29,6 +29,16 @@ Proofs and better solutions for two public benchmark tables. Submitted to the ta
 
 The tables as sent, the method, the limits and how to check a file yourself: **[DETAIL.md](DETAIL.md)**
 
+## Open claims, not submitted
+
+Three more results that we have worked out and not sent to anyone yet:
+
+- **A chip route from 2012** can barely be shortened any further.
+- **The best 13-number sorter** needs a different opening to get any smaller.
+- **Finding the middle of 17** takes more comparisons than the published minimum.
+
+What each one says, how well it has been checked and what is still missing: **[OPEN-CLAIMS.md](OPEN-CLAIMS.md)**
+
 ## Who made this
 
 Code and proofs were produced and checked by AI systems. Directed by Pavol Kumorovitz.
