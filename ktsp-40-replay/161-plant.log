@@ -1,0 +1,25 @@
+asteroids_40_161.cert.npz cc4064cab88c6ba22e11dc73a1eca4f87feb49c029d4eafdfc089e8624240ed6
+asteroids_40_161.sol 062907cee1ec866390beb951a15505fce7fbd7265922a1a0cf94fb29ba7e920b
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.88
+0.00s  grid=161 SHA256=b233a59c11f34ac4606440051f17d70cdeee6f7e06b51c0d84e58c93a94b1b1e
+3.71s  20099200 arcs, filed exact 306598.4556437385695, adversarial target 30659845564391
+3.71s  CONTROL planted depot revisit at t=7, known cost 30659845564390
+23.90s  closed, vector width 4
+24.09s  suffix 30, 79360 labels
+24.26s  suffix 20, 164872 labels
+24.44s  suffix 10, 256504 labels
+24.59s  suffix 0, 323946 labels
+24.59s  root bound 299684.59176784
+26.26s  1000000 expansions, 4923641 calls
+26.72s  2000000 expansions, 9927826 calls
+27.11s  3000000 expansions, 15244396 calls
+27.16s  witness 30659845564390 0@0 26@6 7@17 28@20 19@28 24@32 29@38 5@45 10@51 9@55 4@59 27@66 8@72 25@74 12@79 1@82 15@85 32@88 2@89 33@90 37@92 31@93 21@94 14@96 22@98 11@100 17@103 13@107 39@110 3@113 34@116 16@118 36@123 18@126 6@132 30@134 35@137 23@145 38@151 20@157 0@160
+27.16s  strict < 30659845564391 found=True, 3100141 expansions, 15835298 calls
+27.16s  PLANT DETECTED

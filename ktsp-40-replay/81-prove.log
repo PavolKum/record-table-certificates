@@ -1,0 +1,27 @@
+asteroids_40_81.cert.npz 6133c1ae8c9c9964f4e0ce5a15944fd40530ebfb6b97c6ab88f9e5de6a30af23
+asteroids_40_81.sol b1d0fc09db97438983dad23239e2b156abbc191ac7d02b275459898c3ee485a3
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.78
+0.00s  grid=81 SHA256=d3a7d7a6f1b186e970faeef0c1b1334555416ac2b3ca749ba0b8470138f3b1dc
+0.69s  5057600 arcs, filed exact 316527.1084013404817, adversarial target 31652710840153
+3.17s  closed, vector width 4
+3.20s  suffix 30, 27894 labels
+3.23s  suffix 20, 56960 labels
+3.25s  suffix 10, 88492 labels
+3.28s  suffix 0, 111371 labels
+3.28s  root bound 308331.2994129
+3.30s  suffix 30, 28158 labels
+3.33s  suffix 20, 58051 labels
+3.36s  suffix 10, 90854 labels
+3.39s  suffix 0, 114370 labels
+3.39s  root bound 308924.49570319
+4.67s  strict < 31652710840153 found=False, 816021 expansions, 2411932 calls
+4.96s  witness 31652710840153 0@0 26@3 7@8 28@9 19@13 24@15 29@18 11@20 34@22 16@23 10@27 9@29 4@31 27@34 8@37 25@38 15@41 1@42 37@43 32@44 2@45 33@46 22@47 14@48 21@49 17@50 20@51 6@52 18@54 5@56 36@58 30@61 3@63 35@65 31@66 13@68 39@69 12@72 23@74 38@77 0@80
+4.96s  strict < 31652710840154 found=True, 633252 expansions, 1850783 calls
+4.96s  PROVED unique optimum on the supplied grid

@@ -1,0 +1,83 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.62
+0.00s  grid=81 SHA256=d3a7d7a6f1b186e970faeef0c1b1334555416ac2b3ca749ba0b8470138f3b1dc
+0.66s  5057600 arcs, filed exact 316527.1084013404817, adversarial target 31652710840153
+3.00s  closed, vector width 4
+3.03s  suffix 30, 27894 labels
+3.05s  suffix 20, 56960 labels
+3.08s  suffix 10, 88492 labels
+3.10s  suffix 0, 111371 labels
+3.10s  root bound 308331.2994129
+3.13s  suffix 30, 28158 labels
+3.15s  suffix 20, 58051 labels
+3.17s  suffix 10, 90854 labels
+3.20s  suffix 0, 114370 labels
+3.20s  root bound 308924.49570319
+4.34s  strict < 31652710840153 found=False, 816021 expansions, 2411932 calls
+4.59s  witness 31652710840153 0@0 26@3 7@8 28@9 19@13 24@15 29@18 11@20 34@22 16@23 10@27 9@29 4@31 27@34 8@37 25@38 15@41 1@42 37@43 32@44 2@45 33@46 22@47 14@48 21@49 17@50 20@51 6@52 18@54 5@56 36@58 30@61 3@63 35@65 31@66 13@68 39@69 12@72 23@74 38@77 0@80
+4.59s  strict < 31652710840154 found=True, 633252 expansions, 1850783 calls
+4.59s  PROVED unique optimum on the supplied grid
+0.00s  grid=81 SHA256=d3a7d7a6f1b186e970faeef0c1b1334555416ac2b3ca749ba0b8470138f3b1dc
+0.63s  5057600 arcs, filed exact 316527.1084013404817, adversarial target 31652710840153
+0.63s  CONTROL planted depot revisit at t=4, known cost 31652710840152
+2.90s  closed, vector width 4
+2.94s  suffix 30, 27894 labels
+2.96s  suffix 20, 56960 labels
+2.98s  suffix 10, 88492 labels
+3.01s  suffix 0, 111371 labels
+3.01s  root bound 306236.10691376
+3.03s  suffix 30, 28158 labels
+3.06s  suffix 20, 58051 labels
+3.08s  suffix 10, 90854 labels
+3.11s  suffix 0, 114370 labels
+3.11s  root bound 307032.45713781
+4.27s  1000000 expansions, 2811909 calls
+4.34s  witness 31652710840152 0@0 26@3 7@8 28@9 19@13 24@15 29@18 11@20 34@22 16@23 10@27 9@29 4@31 27@34 8@37 25@38 15@41 1@42 37@43 32@44 2@45 33@46 22@47 14@48 21@49 17@50 20@51 6@52 18@54 5@56 36@58 30@61 3@63 35@65 31@66 13@68 39@69 12@72 23@74 38@77 0@80
+4.34s  strict < 31652710840153 found=True, 1098765 expansions, 3092179 calls
+4.34s  PLANT DETECTED
+0.00s  grid=161 SHA256=b233a59c11f34ac4606440051f17d70cdeee6f7e06b51c0d84e58c93a94b1b1e
+3.58s  20099200 arcs, filed exact 306598.4556437385695, adversarial target 30659845564391
+22.34s  closed, vector width 4
+22.53s  suffix 30, 79360 labels
+22.71s  suffix 20, 164872 labels
+22.90s  suffix 10, 256504 labels
+23.06s  suffix 0, 323946 labels
+23.06s  root bound 300932.61097845
+24.74s  1000000 expansions, 4994742 calls
+25.17s  2000000 expansions, 10337353 calls
+25.59s  strict < 30659845564391 found=False, 2993895 expansions, 16169223 calls
+25.77s  1000000 expansions, 4994742 calls
+25.98s  2000000 expansions, 10337353 calls
+26.00s  witness 30659845564391 0@0 26@6 7@17 28@20 19@28 24@32 29@38 5@45 10@51 9@55 4@59 27@66 8@72 25@74 12@79 1@82 15@85 32@88 2@89 33@90 37@92 31@93 21@94 14@96 22@98 11@100 17@103 13@107 39@110 3@113 34@116 16@118 36@123 18@126 6@132 30@134 35@137 23@145 38@151 20@157 0@160
+26.00s  strict < 30659845564392 found=True, 2077719 expansions, 10780911 calls
+26.00s  PROVED unique optimum on the supplied grid
+0.00s  grid=161 SHA256=b233a59c11f34ac4606440051f17d70cdeee6f7e06b51c0d84e58c93a94b1b1e
+3.67s  20099200 arcs, filed exact 306598.4556437385695, adversarial target 30659845564391
+3.67s  CONTROL planted depot revisit at t=7, known cost 30659845564390
+22.64s  closed, vector width 4
+22.83s  suffix 30, 79360 labels
+23.01s  suffix 20, 164872 labels
+23.19s  suffix 10, 256504 labels
+23.34s  suffix 0, 323946 labels
+23.34s  root bound 299684.59176784
+25.08s  1000000 expansions, 4923641 calls
+25.52s  2000000 expansions, 9927826 calls
+25.90s  3000000 expansions, 15244396 calls
+25.95s  witness 30659845564390 0@0 26@6 7@17 28@20 19@28 24@32 29@38 5@45 10@51 9@55 4@59 27@66 8@72 25@74 12@79 1@82 15@85 32@88 2@89 33@90 37@92 31@93 21@94 14@96 22@98 11@100 17@103 13@107 39@110 3@113 34@116 16@118 36@123 18@126 6@132 30@134 35@137 23@145 38@151 20@157 0@160
+25.95s  strict < 30659845564391 found=True, 3100141 expansions, 15835298 calls
+25.95s  PLANT DETECTED
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.65
+0.35s  1000 six-body networks agree with direct raw-arc subset DP at both cutoffs. Seed 261214, label cap 2.

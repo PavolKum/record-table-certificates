@@ -25,7 +25,8 @@ Proofs and better solutions for two public benchmark tables. Submitted to the ta
 ## What to keep in mind
 
 - Both results are submitted, not yet confirmed by the table keepers.
-- The two 40-asteroid proofs rest on one verifier. The four 40-team schedules rest on our own checks only.
+- A [second, independently written verifier](ktsp-40-replay/README.md) shows that **no other route can beat or tie** either 40-asteroid tour on its time grid. This supplement came after the original submission.
+- The four 40-team schedules rest on our own checks only.
 
 The tables as sent, the method, the limits and how to check a file yourself: **[DETAIL.md](DETAIL.md)**
 

@@ -4,6 +4,8 @@ The two tables as sent to the table keepers on 13 December 2026, with the checks
 
 ### Keplerian TSP (ESA benchmark)
 
+**Supplement, 15 December 2026.** A [separate C# verifier](ktsp-40-replay/README.md) established that both 40-asteroid tours are uniquely optimal on their respective grids. It closed the small gap on the 81-point grid and excluded ties on both. The table and email quotes below preserve the original submission.
+
 The table as sent:
 
 ```
@@ -29,7 +31,7 @@ From the email, verbatim:
 What rests on what:
 
 - jovianmoons_20_161, asteroids_20_161: two separately written programs. The tours are the published ones; only the proofs are new.
-- asteroids_40_81, asteroids_40_161: one verifier.
+- asteroids_40_81 and asteroids_40_161 had one verifier at submission. The [supplement](ktsp-40-replay/README.md) adds a second implementation and replay instructions.
 - asteroids_80_81 bound: replayed by one program.
 
 To check a file yourself: follow the commands in `ktsp/README.txt` (network files from the benchmark, Python 3 with numpy, numba, pyarrow). `ktsp/MANIFEST.txt` lists the SHA-256 of every file.
