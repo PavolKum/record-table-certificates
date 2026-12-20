@@ -1,0 +1,12 @@
+SHA-256 of the archive and of every file inside it
+
+1794dae44258c8ddd62430e366c67a6e461cc12bb8c90ef439318742f0bfb4a9  sra104815-251189-1078847884093601.zip
+
+72d01e12a58aa32892c3ad32c19a50f2f7b2cd855f9b07cdd1176136a73d5146  sra104815-251189-1078847884093601.zip/README.md
+53bf04f8c8cb76d0e2ec453d809101f59fcd577eb582d2163404f1e3308ac01b  sra104815-251189-1078847884093601.zip/verify.py
+17c2a6902160a91f5c20a6d400fd206fc87a197954862ca7e89d9ff46214806c  sra104815-251189-1078847884093601.zip/checkpoint.txt.gz
+77479dfbbd02d49e7d811e91489befd82fca29528422333336f1945702da6a84  sra104815-251189-1078847884093601.zip/adjustment.json.gz
+
+Check it yourself: unzip, download the public instance file named in the archive's README.md,
+then run   python -I -B verify.py sra104815.tsp.gz   (Python 3.10 or later, standard library only).
+Expected last line: VERIFIED 251189 numerator 1078847884093601 denominator 4294967296 ...

@@ -8,7 +8,7 @@ may already be known.
 
 | | In one line | How well checked |
 |---|---|---|
-| 1 | A route from 2012 can be shortened by 0.06% at the very most | **Checked three ways**: the program that built it, its own verifier, and a checker written separately |
+| 1 | A route from 2012 can be shortened by at most 153 units, about 0.06% | **Checked three ways**: the program that built it, its own verifier, and a checker written separately |
 | 2 | The best 13-number sorter needs a different first move to get any smaller | **Checked once**, by one computer search |
 | 3 | Finding the middle of 17 takes at least 30 comparisons, not 29 | **Argued on paper**, read twice |
 
@@ -22,6 +22,7 @@ We show that **no route can be shorter than 251,189**. So at most 153 units are 
 - **Checked:** the proof is a list of 31,943 simple facts that every route must obey. Its own verifier re-proves
   each one from the points themselves, and a second checker, written separately by a different AI system,
   arrives at the same number to the last digit. Both reject a damaged copy.
+- **The proof file:** [`chip/sra104815-251189-1078847884093601.zip`](chip/sra104815-251189-1078847884093601.zip) holds the proof and its verifier; its SHA-256 is in [`chip/MANIFEST.txt`](chip/MANIFEST.txt). Running it takes a few seconds.
 - **Earlier figure:** on 13 December this page said 250,590. That limit is still true; this one is tighter.
 - **Missing:** nobody has yet looked for an earlier published limit.
 - **What it does not say:** that a shorter route exists. It only says how little room is left.

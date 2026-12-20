@@ -15,7 +15,7 @@
 <rect x="382.0" y="77.0" width="5" height="6" rx="2.5" fill="#8b949e"/>
 <rect x="390.0" y="77.0" width="5" height="6" rx="2.5" fill="#8b949e"/>
 <rect x="533.8" y="87.0" width="93.2" height="6" rx="3" fill="#338ced"/>
-<text x="650.0" y="84.0" font-size="13" fill="#f0f6fc" text-anchor="start" font-weight="600">at most 0.06% left</text>
+<text x="650.0" y="84.0" font-size="13" fill="#f0f6fc" text-anchor="start" font-weight="600">at most 153 left, 0.06%</text>
 <text x="650.0" y="101.0" font-size="12" fill="#9198a1" text-anchor="start" font-weight="400">checked three ways</text>
 <text x="354.0" y="154.0" font-size="14" fill="#f0f6fc" text-anchor="end" font-weight="600">13-number sorter</text>
 <text x="354.0" y="171.0" font-size="12" fill="#9198a1" text-anchor="end" font-weight="400">fewest steps in nine rounds</text>

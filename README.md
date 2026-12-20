@@ -29,12 +29,12 @@ to the table keepers; three more are **held** as open claims.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/claims-dark.svg">
-  <img src="assets/claims-light.svg" alt="Three open claims. Chip tour: the best route of 251,342 can be shortened by at most 0.06 percent, to no less than 251,189, checked three ways. 13-number sorter: 46 steps are needed with the best design's opening, checked once. Middle of 17: 29 comparisons are ruled out, leaving 30 or 31, argued on paper." width="820">
+  <img src="assets/claims-light.svg" alt="Three open claims. Chip tour: the best route of 251,342 can be shortened by at most 153 units, about 0.06 percent, to no less than 251,189, checked three ways. 13-number sorter: 46 steps are needed with the best design's opening, checked once. Middle of 17: 29 comparisons are ruled out, leaving 30 or 31, argued on paper." width="820">
 </picture>
 
 <sub>Each row is one open question: the grey bar is where the answer could lie before, the blue is what we show now.</sub>
 
-- **Chip tour**: a route from 2012 through 104,814 points can be shortened by 0.06% at the very most.
+- **Chip tour**: a route from 2012 through 104,814 points can be shortened by at most 153 units, about 0.06%.
 - **13-number sorter**: the best design needs a different opening to get any smaller.
 - **Middle of 17**: finding it takes at least 30 comparisons, not 29.
 
@@ -54,6 +54,7 @@ What each one means in plain words, how well it was checked and what is missing:
 | [OPEN-CLAIMS.md](OPEN-CLAIMS.md) | The three open claims, each with its check and what is still missing |
 | [`ktsp/`](ktsp/) | Routes, proofs and verifiers for the Keplerian TSP |
 | [`ktsp-40-replay/`](ktsp-40-replay/) | The second, independent replay of the two 40-asteroid proofs |
+| [`chip/`](chip/) | The proof file for the chip-tour limit of 251,189, with its checker |
 | [`robinx/`](robinx/) | The 40 schedules and the table for RobinX |
 
 ## Who made this
