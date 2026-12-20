@@ -1,0 +1,35 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'Tape.initOK' depends on axioms: [propext, Quot.sound]
+'Tape.early' does not depend on any axioms
+'Tape.certified' does not depend on any axioms
+checked Tape
+'Tape.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tape.quiet' depends on axioms: [propext, Quot.sound]
+'Tape.period' depends on axioms: [propext, Quot.sound]
+'Tape.safe_forever' depends on axioms: [propext, Quot.sound]
+checked Theorems
+'Tape.Raw.first_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tape.Raw.oneEpoch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tape.Raw.halt_requires_breach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tape.Raw.nonhalting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tape.Raw.original_nonhalting' depends on axioms: [propext, Classical.choice, Quot.sound]
+checked Raw
+'Tape.each_lock' depends on axioms: [propext, Quot.sound]
+checked Challenge
+Tape.Raw.first_obstruction (k : Nat) (h : Halted (run k blank)) :
+  ∃ j t,
+    205 ≤ j ∧
+      j ≤ t ∧
+        t < k ∧
+          run t blank = start (epoch j) ∧
+            Through (j - 1) ∧ stateAt j ∈ states ∧ ceiling (j % 89) < debt (List.drop 33 (epoch j))
+Tape.Raw.nonhalting (h : Always) (k : Nat) : ¬Halted (run k blank)
+Tape.period (h : Always) (n : Nat) (hn : 205 ≤ n) :
+  List.take 28 (epoch (n + 89)) = List.take 28 (epoch n) ∧
+    debt (epoch (n + 89)) = debt (epoch n) ∧ List.length (epoch (n + 89)) = List.length (epoch n) + 181
+'Tape.Raw.first_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tape.Raw.original_nonhalting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tape.Raw.nonhalting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tape.each_lock' depends on axioms: [propext, Quot.sound]
+'Tape.period' depends on axioms: [propext, Quot.sound]
+checked Controls
