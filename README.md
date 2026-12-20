@@ -5,6 +5,8 @@ to the table keepers; three more are **held** as open claims.
 
 **[Submitted results in detail](DETAIL.md)** · **[Open claims](OPEN-CLAIMS.md)**
 
+**[Line 35 in Lean 4](line35/lean/README.md)** · A conditional nonhalting proof for a two-state, five-symbol Turing machine. Whether the blank run satisfies the condition forever remains open.
+
 ## Submitted on 13 December 2026, awaiting confirmation
 
 <picture>
@@ -56,6 +58,7 @@ What each one means in plain words, how well it was checked and what is missing:
 | [`ktsp-40-replay/`](ktsp-40-replay/) | The second, independent replay of the two 40-asteroid proofs |
 | [`chip/`](chip/) | The proof file for the chip-tour limit of 251,189, with its checker |
 | [`robinx/`](robinx/) | The 40 schedules and the table for RobinX |
+| [`line35/lean/`](line35/lean/README.md) | Lean proof, machine instructions and a separate computational check through 500,000 epochs |
 
 ## Who made this
 
